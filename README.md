@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Nandini-824/DSA-Practice/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Nandini-824/DSA-Practice/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Nandini-824/DSA-Practice/tree/master/0171-excel-sheet-column-number) |
+| [0231-power-of-two](https://github.com/Nandini-824/DSA-Practice/tree/master/0231-power-of-two) |
 ## Memoization
 |  |
 | ------- |
@@ -131,4 +132,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0190-reverse-bits](https://github.com/Nandini-824/DSA-Practice/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Nandini-824/DSA-Practice/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/Nandini-824/DSA-Practice/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/Nandini-824/DSA-Practice/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
