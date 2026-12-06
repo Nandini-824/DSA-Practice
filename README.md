@@ -135,8 +135,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/Nandini-824/DSA-Practice/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Nandini-824/DSA-Practice/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Nandini-824/DSA-Practice/tree/master/0231-power-of-two) |
+| [0401-binary-watch](https://github.com/Nandini-824/DSA-Practice/tree/master/0401-binary-watch) |
 ## Recursion
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Nandini-824/DSA-Practice/tree/master/0231-power-of-two) |
+## Backtracking
+|  |
+| ------- |
+| [0401-binary-watch](https://github.com/Nandini-824/DSA-Practice/tree/master/0401-binary-watch) |
 <!---LeetCode Topics End-->
