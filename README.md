@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/Nandini-824/DSA-Practice/tree/master/0035-search-insert-position) |
 | [0099-recover-binary-search-tree](https://github.com/Nandini-824/DSA-Practice/tree/master/0099-recover-binary-search-tree) |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Nandini-824/DSA-Practice/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Nandini-824/DSA-Practice/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nandini-824/DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/Nandini-824/DSA-Practice/tree/master/0134-gas-station) |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Nandini-824/DSA-Practice/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nandini-824/DSA-Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0414-third-maximum-number](https://github.com/Nandini-824/DSA-Practice/tree/master/0414-third-maximum-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Nandini-824/DSA-Practice/tree/master/1752-check-if-array-is-sorted-and-rotated) |
