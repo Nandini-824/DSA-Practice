@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Nandini-824/DSA-Practice/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Nandini-824/DSA-Practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Nandini-824/DSA-Practice/tree/master/1796-second-largest-digit-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nandini-824/DSA-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/Nandini-824/DSA-Practice/tree/master/0171-excel-sheet-column-number) |
 | [0392-is-subsequence](https://github.com/Nandini-824/DSA-Practice/tree/master/0392-is-subsequence) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Nandini-824/DSA-Practice/tree/master/1796-second-largest-digit-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nandini-824/DSA-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Tree
 |  |
 | ------- |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Nandini-824/DSA-Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0414-third-maximum-number](https://github.com/Nandini-824/DSA-Practice/tree/master/0414-third-maximum-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Nandini-824/DSA-Practice/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nandini-824/DSA-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Nandini-824/DSA-Practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nandini-824/DSA-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Greedy
@@ -162,4 +165,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Nandini-824/DSA-Practice/tree/master/0141-linked-list-cycle) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nandini-824/DSA-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
